@@ -1,8 +1,5 @@
 class Solution {
     public String trafficSignal(int timer) {
-        if(timer<0){
-            return "Invalid";
-        }
         if(timer==0){
             return "Green";
         }else if(timer==30){
